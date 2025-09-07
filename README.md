@@ -1,5 +1,11 @@
-## Hi there 👋
+# Hi there, I'm Ben 👋  
 
+💻 Software Developer
+🌍 Based in Israel | Passionate about building useful projects and learning new tech.  
+
+## 🛠️ Tech Stack
+**Languages:** C | Python | C++ 
+**Tools:** Git | VS Code 
 <!--
 **benwainer/benwainer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
